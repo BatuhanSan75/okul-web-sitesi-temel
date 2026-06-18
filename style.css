@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+.box {
+    margin-top: 80px;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.card {
+    background: #1e293b;
+    display: inline-block;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: #1e293b;
+    margin: 5px;
+    padding: 10px;
+}
+
+/* DARK MODE FIX */
+.dark {
+    background: white;
+    color: black;
+}
+
+.dark .card,
+.dark li,
+.dark .box {
+    background: #ddd;
+}

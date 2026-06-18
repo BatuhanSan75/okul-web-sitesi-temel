@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Okul Kulübü</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>💻 Okul Kulübü Dashboard</h1>
+        <button onclick="toggleDarkMode()">🌙</button>
+    </header>
+
+    <!-- LOGIN -->
+    <div id="loginBox" class="box">
+        <h2>Admin Giriş</h2>
+        <input type="password" id="password" placeholder="Şifre">
+        <button onclick="login()">Giriş</button>
+    </div>
+
+    <!-- PANEL -->
+    <div id="panel" style="display:none;">
+
+        <button onclick="logout()">Çıkış</button>
+
+        <h2>📊 Dashboard</h2>
+
+        <div class="card">
+            Toplam Öğrenci: <span id="total">0</span>
+        </div>
+
+        <!-- 🔥 EKLEME FORMU (SENDE EKSİK OLAN BUYDU) -->
+        <h3>➕ Öğrenci Ekle</h3>
+
+        <input type="text" id="name" placeholder="Ad Soyad">
+        <input type="text" id="class" placeholder="Sınıf">
+        <button onclick="addStudent()">Ekle</button>
+
+        <h3>📋 Liste</h3>
+        <ul id="list"></ul>
+
+        <h3>📊 Grafik</h3>
+        <canvas id="chart"></canvas>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
